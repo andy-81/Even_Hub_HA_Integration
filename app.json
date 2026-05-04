@@ -1,0 +1,19 @@
+{
+  "id": "com.evenhubha.integration",
+  "name": "Home Assistant",
+  "version": "0.1.0",
+  "description": "Display Home Assistant states, charts and notifications on your G2 glasses, and speak to HA Assist.",
+  "author": "Even Hub HA Integration",
+  "icon": "assets/icon.png",
+  "entry": "index.html",
+  "companion": "companion/index.html",
+  "permissions": [
+    "network",
+    "microphone"
+  ],
+  "display": {
+    "width": 576,
+    "height": 288,
+    "depth": 4
+  }
+}
